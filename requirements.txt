@@ -1,0 +1,12 @@
+# analysis/verify_claims.py needs nothing beyond the standard library.
+# Everything below is for regenerating figures or re-running measurements.
+
+matplotlib>=3.7          # analysis/make_figures.py
+numpy>=1.24
+
+# measurement / evaluation (target device)
+ultralytics>=8.4.100
+ai-edge-litert>=1.0      # LiteRT interpreter
+onnxruntime>=1.27        # ORT comparison + calibration ablation
+opencv-python>=4.8       # calibration preprocessing
+smbus2>=0.4              # I2C fuel gauge, Raspberry Pi only
