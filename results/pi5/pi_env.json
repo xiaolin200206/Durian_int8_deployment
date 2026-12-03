@@ -1,0 +1,6 @@
+{
+ "platform": "Linux-6.18.60+rpt-rpi-2712-aarch64-with-glibc2.41",
+ "machine": "aarch64",
+ "onnxruntime": "1.32.0",
+ "tol": 0.001
+}

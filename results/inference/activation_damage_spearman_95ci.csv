@@ -1,0 +1,8 @@
+scope,method,rho,ci_low,ci_high,n_observations,n_clusters
+pooled,Spearman; cluster bootstrap by domain×class,0.17016605,-0.07633057,0.37760574,378,14
+test,Spearman; cluster bootstrap by domain×class,0.01185740,-0.31442891,0.50045255,135,5
+sabah,Spearman; cluster bootstrap by domain×class,0.36083588,0.02440063,0.56278703,135,5
+bentong,Spearman; cluster bootstrap by domain×class,0.10349892,-0.41635355,0.44654213,108,4
+format=spt,Spearman; cluster bootstrap by domain×class,0.25677462,0.03147039,0.43623131,126,14
+format=spc,Spearman; cluster bootstrap by domain×class,0.18181622,-0.09823288,0.43878602,126,14
+format=spch,Spearman; cluster bootstrap by domain×class,0.14960221,-0.14666432,0.45016258,126,14

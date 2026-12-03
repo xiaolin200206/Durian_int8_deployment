@@ -1,0 +1,230 @@
+{
+ "yolo11n_s0": {
+  "x_convonly": {
+   "sha256": "c75b549a10aa69350ba7cef73034888c5d2960e0e6170d06885cd83aeba8bbed",
+   "excluded_nodes": 24,
+   "group_nodes": 0,
+   "seconds": 124.0
+  },
+  "x_nosilu": {
+   "sha256": "3e8258da2473c93621d46bfb0cbcab29142d92f78b921b7c796843efa5dac20e",
+   "excluded_nodes": 178,
+   "group_nodes": 154,
+   "seconds": 142.1
+  },
+  "x_noattn": {
+   "sha256": "f24ecfbe57f899645c7ec36aa8164e41ff0b588ac5b95bb160043200311c34f4",
+   "excluded_nodes": 38,
+   "group_nodes": 14,
+   "seconds": 142.0
+  },
+  "x_noconcat": {
+   "sha256": "65aa63bdaa4a76da625b7cb7ce838645bfdfc16ebf4e5e8c843ec83ab70bddc8",
+   "excluded_nodes": 53,
+   "group_nodes": 33,
+   "seconds": 131.0
+  },
+  "x_nohead": {
+   "sha256": "10eea3ae03e074a1c1e601bc65cc1fd6c47a1aadf0076739906b1670399e01a6",
+   "excluded_nodes": 84,
+   "group_nodes": 84,
+   "seconds": 147.6
+  },
+  "x_nostem": {
+   "sha256": "c78acc0c3756c50eca1f745df8aa130471342ea3e9cf0ae98ab698a6fc984417",
+   "excluded_nodes": 30,
+   "group_nodes": 6,
+   "seconds": 143.9
+  }
+ },
+ "yolo11n_s1": {
+  "x_convonly": {
+   "sha256": "e3ef39cf6f1e7ae264d88f37590b329a55e8cc0228658eedab5fb6398012abaf",
+   "excluded_nodes": 24,
+   "group_nodes": 0,
+   "seconds": 113.7
+  },
+  "x_nosilu": {
+   "sha256": "509297c4f7d8fa9848d73f33dafcec792d8589d7fc8630c907fa0dcd4c9412a4",
+   "excluded_nodes": 178,
+   "group_nodes": 154,
+   "seconds": 133.3
+  },
+  "x_noattn": {
+   "sha256": "a1aede440b1244e5a8dc6751b34ba5bdd0746bce88555128554a35e00e9daef5",
+   "excluded_nodes": 38,
+   "group_nodes": 14,
+   "seconds": 144.6
+  },
+  "x_noconcat": {
+   "sha256": "b24e4313a709d01795648dcdc08277908c50b2cf67dda109a775472489741b07",
+   "excluded_nodes": 53,
+   "group_nodes": 33,
+   "seconds": 147.9
+  },
+  "x_nohead": {
+   "sha256": "75a4785d59b0ff3d4670eea1547acb1ba76318958b095b96565c47a169371a8c",
+   "excluded_nodes": 84,
+   "group_nodes": 84,
+   "seconds": 143.5
+  },
+  "x_nostem": {
+   "sha256": "01b0f2f4d2e1e42110dd17a18289f6b6762912cff65f1a23c47ada5f1334937a",
+   "excluded_nodes": 30,
+   "group_nodes": 6,
+   "seconds": 146.5
+  }
+ },
+ "yolo11n_s2": {
+  "x_convonly": {
+   "sha256": "a9b7b65bcdb234472b51592280b90617e7145d2c8980242bac524ca5799f24c6",
+   "excluded_nodes": 24,
+   "group_nodes": 0,
+   "seconds": 109.6
+  },
+  "x_nosilu": {
+   "sha256": "6c6fbe0b07b9b4353e84d224fcf1e0269099bbf572aeeed8eaebc982287cb248",
+   "excluded_nodes": 178,
+   "group_nodes": 154,
+   "seconds": 134.4
+  },
+  "x_noattn": {
+   "sha256": "928053a1cdcfc442c1628dc6f8e981060c5d6393acfa9265e076919af1f8b1ae",
+   "excluded_nodes": 38,
+   "group_nodes": 14,
+   "seconds": 140.7
+  },
+  "x_noconcat": {
+   "sha256": "a4c6c0633aa74594e00073883d9451eca02ecb43840ddb3e375028676289cd46",
+   "excluded_nodes": 53,
+   "group_nodes": 33,
+   "seconds": 145.5
+  },
+  "x_nohead": {
+   "sha256": "41acad407843b60f53cb5cdf16f83d8097ed381f5818fce941948b0809cc6c0e",
+   "excluded_nodes": 84,
+   "group_nodes": 84,
+   "seconds": 135.5
+  },
+  "x_nostem": {
+   "sha256": "e63d5a30d38d9fb354afa0bb3958b71a43100cd0847e2e4b8ff6f971e0632cc5",
+   "excluded_nodes": 30,
+   "group_nodes": 6,
+   "seconds": 135.7
+  }
+ },
+ "yolo11s_s0": {
+  "x_convonly": {
+   "sha256": "defd86419d196b8b126d07ed04f58cac00a6983f7be5f257ddc28073bf72715e",
+   "excluded_nodes": 24,
+   "group_nodes": 0,
+   "seconds": 188.4
+  },
+  "x_nosilu": {
+   "sha256": "a835166a13c729ea82f8c101ac521285a095a4d67a3984367b5d69e96655ea8e",
+   "excluded_nodes": 178,
+   "group_nodes": 154,
+   "seconds": 188.2
+  },
+  "x_noattn": {
+   "sha256": "3a8680d743bf53a9134bf9115cbe4fcf50f6efce0c34d143fbc1729ac1a24a0c",
+   "excluded_nodes": 38,
+   "group_nodes": 14,
+   "seconds": 188.5
+  },
+  "x_noconcat": {
+   "sha256": "7a90ba103fc88503ec0003e681ecd3cbba3cdac7aa1e5ccd7683228fc1aee212",
+   "excluded_nodes": 53,
+   "group_nodes": 33,
+   "seconds": 191.5
+  },
+  "x_nohead": {
+   "sha256": "6ff96745f62c1c6a252af0ff5f90ed4723153b9ea0da9aad5a327178709586b1",
+   "excluded_nodes": 84,
+   "group_nodes": 84,
+   "seconds": 186.6
+  },
+  "x_nostem": {
+   "sha256": "f270391d52249e10563bac3658678bba1c27660d214cb3625aeb7c6809f1e5dc",
+   "excluded_nodes": 30,
+   "group_nodes": 6,
+   "seconds": 190.1
+  }
+ },
+ "yolo11s_s1": {
+  "x_convonly": {
+   "sha256": "b442186955baaadbb1591a5bb2fcaf8ebed2bca5db4dc25c8d1692bb18f129ac",
+   "excluded_nodes": 24,
+   "group_nodes": 0,
+   "seconds": 185.3
+  },
+  "x_nosilu": {
+   "sha256": "eb46c77681a25cfdca941a98756fe9f093d2bf90ec118898b76dd15e5416c884",
+   "excluded_nodes": 178,
+   "group_nodes": 154,
+   "seconds": 191.8
+  },
+  "x_noattn": {
+   "sha256": "e269ef3fd2ab8bc274cd8597c684030681fbf303a0bff9e8b411de68667864ba",
+   "excluded_nodes": 38,
+   "group_nodes": 14,
+   "seconds": 196.4
+  },
+  "x_noconcat": {
+   "sha256": "0f2d594b9ec5e64db4730fb9c38cf9f6a440a354876fc47473997bcdc64c8c89",
+   "excluded_nodes": 53,
+   "group_nodes": 33,
+   "seconds": 193.6
+  },
+  "x_nohead": {
+   "sha256": "a0311f002b9e49dc1fd1bc96f88a1f89e41e0d72142915833229e56c92115d04",
+   "excluded_nodes": 84,
+   "group_nodes": 84,
+   "seconds": 185.2
+  },
+  "x_nostem": {
+   "sha256": "8ad429392544a4ea8ed920df62fcb3c78808b1a4b3cc7c844d05677cb12b370d",
+   "excluded_nodes": 30,
+   "group_nodes": 6,
+   "seconds": 189.8
+  }
+ },
+ "yolo11s_s2": {
+  "x_convonly": {
+   "sha256": "bf3a32127ecffe0a8f0c08ea663c7ca59357b82a4b39a913cb9efc3b9ab98fd0",
+   "excluded_nodes": 24,
+   "group_nodes": 0,
+   "seconds": 197.0
+  },
+  "x_nosilu": {
+   "sha256": "14457cc526b9bd01eff94dcc05d0b71c1741f4cbd4bcaf8a70ab998144653f1d",
+   "excluded_nodes": 178,
+   "group_nodes": 154,
+   "seconds": 186.2
+  },
+  "x_noattn": {
+   "sha256": "233f13cc97ffcaad65f01004e8be6d6f890187f493a1d530fb54a42850e3d69f",
+   "excluded_nodes": 38,
+   "group_nodes": 14,
+   "seconds": 189.5
+  },
+  "x_noconcat": {
+   "sha256": "4c8e14c679533bb1e093c9807a0e06880a7dab8caa4f7903cbcea163225de953",
+   "excluded_nodes": 53,
+   "group_nodes": 33,
+   "seconds": 188.6
+  },
+  "x_nohead": {
+   "sha256": "1d24034a7655c28beabb4492e3ef6b135671a732f83f9b5d6679359f8dac0833",
+   "excluded_nodes": 84,
+   "group_nodes": 84,
+   "seconds": 188.6
+  },
+  "x_nostem": {
+   "sha256": "5767d0087364f335d04bf419c4cfde4e1557cbb11aff94e8eb4a26b44953e4c2",
+   "excluded_nodes": 30,
+   "group_nodes": 6,
+   "seconds": 188.2
+  }
+ }
+}

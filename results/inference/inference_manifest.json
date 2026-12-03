@@ -1,0 +1,28 @@
+{
+  "created_unix": 1796151240.2388844,
+  "bootstrap_draws": 1000,
+  "correlation_bootstrap_draws": 5000,
+  "seed": 20261201,
+  "domains": [
+    "test",
+    "sabah",
+    "bentong"
+  ],
+  "models": [
+    "yolo11n",
+    "yolo11s",
+    "yolo11m"
+  ],
+  "formats": [
+    "fp16",
+    "dyn",
+    "spt",
+    "spc",
+    "spch"
+  ],
+  "paired_bootstrap": "resamples training seeds and, within selected seed, paired evaluation images",
+  "interaction": "difference of paired bootstrap damage draws",
+  "activation_ci": "Spearman correlation; cluster bootstrap by domain\u00d7class",
+  "threshold_scope": "accuracy only; excludes Pi5 latency and energy",
+  "elapsed_seconds": 14887.22255063057
+}

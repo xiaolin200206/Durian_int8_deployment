@@ -1,0 +1,6 @@
+artefact,images,pi_mAP50,server_mAP50,abs_diff,worst_class_AP50_diff,pass_
+yolo11n_s0_fp32,161,0.29633,0.29633,0.0,0.0,True
+yolo11n_s0_spt,161,0.2685,0.2689,0.00041,0.00349,False
+yolo11n_s0_spch,161,0.27872,0.27855,0.00017,0.00089,True
+yolo11s_s0_spt,161,0.25524,0.25531,7e-05,0.00066,True
+yolo11m_s0_spt,161,0.29356,0.29538,0.00182,0.01204,False

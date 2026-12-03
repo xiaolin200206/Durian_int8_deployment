@@ -1,0 +1,33 @@
+{
+  "created_unix": 1796178832.6728504,
+  "platform": "Linux-6.18.60+rpt-rpi-2712-aarch64-with-glibc2.41",
+  "machine": "aarch64",
+  "python": "3.13.5",
+  "onnxruntime": "1.32.0",
+  "providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "threads": 4,
+  "images": 161,
+  "warmup": 20,
+  "duration_seconds": 60.0,
+  "trials": 3,
+  "idle_seconds_per_trial": 60.0,
+  "cooldown_seconds": 5.0,
+  "seed": 20261201,
+  "formats": [
+    "fp32",
+    "fp16",
+    "dyn",
+    "spt",
+    "spc",
+    "spch"
+  ],
+  "artefacts": 54,
+  "energy_boundary": "Waveshare UPS HAT (E) battery side",
+  "power_definition": "battery_voltage * abs(negative discharge current)",
+  "preprocessing_excluded": true,
+  "session_creation_excluded": true,
+  "resume_completed_at_start": 42
+}

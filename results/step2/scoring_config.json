@@ -1,0 +1,10 @@
+{
+ "decode": {
+  "conf_eval": 0.001,
+  "iou_nms": 0.7,
+  "max_det": 300,
+  "single_label": true,
+  "conf_operating_point": 0.25
+ },
+ "metric": "COCO-style greedy matching, 101-point AP"
+}

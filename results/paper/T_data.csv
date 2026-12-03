@@ -1,0 +1,7 @@
+class,train_boxes,val_boxes,test_boxes,sabah_boxes,bentong_boxes,test_images,sabah_images,bentong_images
+Algal,1691,309,312,819,1881,44,61,97
+Leaf_rot,416,77,77,362,951,40,143,139
+Phomopsis,5113,762,752,620,440,40,128,102
+Psyllid,2564,453,455,921,25,21,93,12
+Psyllid_damage,1606,335,317,666,227,21,55,43
+leaf_hopper_damage,95,20,19,12,13,19,12,8

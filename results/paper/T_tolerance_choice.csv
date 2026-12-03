@@ -1,0 +1,13 @@
+model,map_tol,recall_tol,formats_passing_all_three_sites,fastest_passing
+yolo11n,0.005,0.02,none,fp32
+yolo11n,0.01,0.05,none,fp32
+yolo11n,0.02,0.05,none,fp32
+yolo11n,0.03,0.1,spc spch,spc
+yolo11s,0.005,0.02,none,fp32
+yolo11s,0.01,0.05,none,fp32
+yolo11s,0.02,0.05,dyn,dyn
+yolo11s,0.03,0.1,dyn spc spch spt,spt
+yolo11m,0.005,0.02,none,fp32
+yolo11m,0.01,0.05,dyn spch spt,spt
+yolo11m,0.02,0.05,dyn spc spch spt,spt
+yolo11m,0.03,0.1,dyn spc spch spt,spt

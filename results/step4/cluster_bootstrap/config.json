@@ -1,0 +1,12 @@
+{
+ "boot": 1000,
+ "levels": [
+  "training seed",
+  "evaluation cluster"
+ ],
+ "clusters": {
+  "val/test": "capture group from data_manifest.csv",
+  "sabah/bentong": "tree prefix"
+ },
+ "paired": "same draws for FP32 and every format, model and set"
+}

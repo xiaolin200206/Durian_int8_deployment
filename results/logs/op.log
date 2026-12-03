@@ -1,0 +1,203 @@
+== yolo11n_s0: x_nosilu 154, x_noattn 14, x_noconcat 33, x_nohead 84, x_nostem 6, tail 24
+   x_convonly: excluded 24 nodes, 124.0 s
+   x_nosilu: excluded 178 nodes, 142.1 s
+   x_noattn: excluded 38 nodes, 142.0 s
+   x_noconcat: excluded 53 nodes, 131.0 s
+   x_nohead: excluded 84 nodes, 147.6 s
+   x_nostem: excluded 30 nodes, 143.9 s
+== yolo11n_s1: x_nosilu 154, x_noattn 14, x_noconcat 33, x_nohead 84, x_nostem 6, tail 24
+   x_convonly: excluded 24 nodes, 113.7 s
+   x_nosilu: excluded 178 nodes, 133.3 s
+   x_noattn: excluded 38 nodes, 144.6 s
+   x_noconcat: excluded 53 nodes, 147.9 s
+   x_nohead: excluded 84 nodes, 143.5 s
+   x_nostem: excluded 30 nodes, 146.5 s
+== yolo11n_s2: x_nosilu 154, x_noattn 14, x_noconcat 33, x_nohead 84, x_nostem 6, tail 24
+   x_convonly: excluded 24 nodes, 109.6 s
+   x_nosilu: excluded 178 nodes, 134.4 s
+   x_noattn: excluded 38 nodes, 140.7 s
+   x_noconcat: excluded 53 nodes, 145.5 s
+   x_nohead: excluded 84 nodes, 135.5 s
+   x_nostem: excluded 30 nodes, 135.7 s
+== yolo11s_s0: x_nosilu 154, x_noattn 14, x_noconcat 33, x_nohead 84, x_nostem 6, tail 24
+   x_convonly: excluded 24 nodes, 188.4 s
+   x_nosilu: excluded 178 nodes, 188.2 s
+   x_noattn: excluded 38 nodes, 188.5 s
+   x_noconcat: excluded 53 nodes, 191.5 s
+   x_nohead: excluded 84 nodes, 186.6 s
+   x_nostem: excluded 30 nodes, 190.1 s
+== yolo11s_s1: x_nosilu 154, x_noattn 14, x_noconcat 33, x_nohead 84, x_nostem 6, tail 24
+   x_convonly: excluded 24 nodes, 185.3 s
+   x_nosilu: excluded 178 nodes, 191.8 s
+   x_noattn: excluded 38 nodes, 196.4 s
+   x_noconcat: excluded 53 nodes, 193.6 s
+   x_nohead: excluded 84 nodes, 185.2 s
+   x_nostem: excluded 30 nodes, 189.8 s
+== yolo11s_s2: x_nosilu 154, x_noattn 14, x_noconcat 33, x_nohead 84, x_nostem 6, tail 24
+   x_convonly: excluded 24 nodes, 197.0 s
+   x_nosilu: excluded 178 nodes, 186.2 s
+   x_noattn: excluded 38 nodes, 189.5 s
+   x_noconcat: excluded 53 nodes, 188.6 s
+   x_nohead: excluded 84 nodes, 188.6 s
+   x_nostem: excluded 30 nodes, 188.2 s
+written quant/op_manifest.json
+36 artefacts x 4 sets = 144 jobs on 14 workers
+  [1/144] yolo11n_s0_x_nohead test: mAP50 0.2716  (12 s)
+  [2/144] yolo11n_s0_x_noattn val: mAP50 0.2216  (12 s)
+  [3/144] yolo11n_s0_x_noattn test: mAP50 0.2764  (13 s)
+  [4/144] yolo11n_s0_x_noconcat val: mAP50 0.2274  (14 s)
+  [5/144] yolo11n_s0_x_noconcat bentong: mAP50 0.1428  (14 s)
+  [6/144] yolo11n_s0_x_nohead val: mAP50 0.2321  (14 s)
+  [7/144] yolo11n_s0_x_noconcat test: mAP50 0.2757  (14 s)
+  [8/144] yolo11n_s0_x_convonly val: mAP50 0.2227  (14 s)
+  [9/144] yolo11n_s0_x_noattn bentong: mAP50 0.1517  (15 s)
+  [10/144] yolo11n_s0_x_convonly test: mAP50 0.2670  (20 s)
+  [11/144] yolo11n_s0_x_convonly bentong: mAP50 0.1466  (21 s)
+  [12/144] yolo11n_s0_x_noattn sabah: mAP50 0.2314  (21 s)
+  [13/144] yolo11n_s0_x_nostem val: mAP50 0.2531  (23 s)
+  [14/144] yolo11n_s0_x_nostem test: mAP50 0.2799  (24 s)
+  [15/144] yolo11n_s0_x_noconcat sabah: mAP50 0.2352  (25 s)
+  [16/144] yolo11n_s0_x_nohead bentong: mAP50 0.1511  (28 s)
+  [17/144] yolo11n_s0_x_nohead sabah: mAP50 0.2333  (30 s)
+  [18/144] yolo11n_s0_x_nosilu val: mAP50 0.2314  (30 s)
+  [19/144] yolo11n_s0_x_nosilu test: mAP50 0.2654  (32 s)
+  [20/144] yolo11n_s0_x_convonly sabah: mAP50 0.2253  (32 s)
+  [21/144] yolo11n_s0_x_nostem bentong: mAP50 0.1495  (33 s)
+  [22/144] yolo11n_s0_x_nosilu bentong: mAP50 0.1549  (34 s)
+  [23/144] yolo11n_s0_x_nostem sabah: mAP50 0.2329  (35 s)
+  [24/144] yolo11n_s0_x_nosilu sabah: mAP50 0.2337  (36 s)
+  [25/144] yolo11n_s1_x_noattn val: mAP50 0.2535  (37 s)
+  [26/144] yolo11n_s1_x_convonly bentong: mAP50 0.1161  (38 s)
+  [27/144] yolo11n_s1_x_convonly val: mAP50 0.2511  (38 s)
+  [28/144] yolo11n_s1_x_convonly test: mAP50 0.2943  (39 s)
+  [29/144] yolo11n_s1_x_noattn test: mAP50 0.2955  (41 s)
+  [30/144] yolo11n_s1_x_noattn bentong: mAP50 0.1174  (43 s)
+  [31/144] yolo11n_s1_x_convonly sabah: mAP50 0.2210  (45 s)
+  [32/144] yolo11n_s1_x_noattn sabah: mAP50 0.2261  (45 s)
+  [33/144] yolo11n_s1_x_noconcat val: mAP50 0.2490  (45 s)
+  [34/144] yolo11n_s1_x_noconcat test: mAP50 0.2989  (46 s)
+  [35/144] yolo11n_s1_x_nohead test: mAP50 0.2924  (47 s)
+  [36/144] yolo11n_s1_x_nohead val: mAP50 0.2598  (48 s)
+  [37/144] yolo11n_s1_x_noconcat bentong: mAP50 0.1219  (49 s)
+  [38/144] yolo11n_s1_x_nohead bentong: mAP50 0.1203  (49 s)
+  [39/144] yolo11n_s1_x_nostem val: mAP50 0.2615  (53 s)
+  [40/144] yolo11n_s1_x_nostem test: mAP50 0.3003  (54 s)
+  [41/144] yolo11n_s1_x_nosilu val: mAP50 0.2570  (55 s)
+  [42/144] yolo11n_s1_x_nosilu test: mAP50 0.2948  (57 s)
+  [43/144] yolo11n_s1_x_noconcat sabah: mAP50 0.2195  (57 s)
+  [44/144] yolo11n_s1_x_nostem bentong: mAP50 0.1321  (59 s)
+  [45/144] yolo11n_s1_x_nohead sabah: mAP50 0.2288  (60 s)
+  [46/144] yolo11n_s2_x_convonly val: mAP50 0.2593  (60 s)
+  [47/144] yolo11n_s1_x_nosilu bentong: mAP50 0.1234  (61 s)
+  [48/144] yolo11n_s2_x_noattn val: mAP50 0.2598  (62 s)
+  [49/144] yolo11n_s2_x_noattn test: mAP50 0.2896  (63 s)
+  [50/144] yolo11n_s2_x_convonly bentong: mAP50 0.1390  (64 s)
+  [51/144] yolo11n_s1_x_nostem sabah: mAP50 0.2342  (65 s)
+  [52/144] yolo11n_s2_x_convonly test: mAP50 0.2839  (67 s)
+  [53/144] yolo11n_s1_x_nosilu sabah: mAP50 0.2240  (70 s)
+  [54/144] yolo11n_s2_x_noattn bentong: mAP50 0.1591  (70 s)
+  [55/144] yolo11n_s2_x_noconcat val: mAP50 0.2594  (71 s)
+  [56/144] yolo11n_s2_x_noconcat bentong: mAP50 0.1539  (72 s)
+  [57/144] yolo11n_s2_x_nohead test: mAP50 0.2961  (73 s)
+  [58/144] yolo11n_s2_x_noconcat test: mAP50 0.2923  (73 s)
+  [59/144] yolo11n_s2_x_nohead val: mAP50 0.2710  (75 s)
+  [60/144] yolo11n_s2_x_nohead bentong: mAP50 0.1610  (75 s)
+  [61/144] yolo11n_s2_x_noattn sabah: mAP50 0.2077  (75 s)
+  [62/144] yolo11n_s2_x_convonly sabah: mAP50 0.2035  (80 s)
+  [63/144] yolo11n_s2_x_nostem test: mAP50 0.3206  (81 s)
+  [64/144] yolo11n_s2_x_nohead sabah: mAP50 0.2163  (81 s)
+  [65/144] yolo11n_s2_x_nosilu val: mAP50 0.2569  (82 s)
+  [66/144] yolo11n_s2_x_nostem val: mAP50 0.2617  (82 s)
+  [67/144] yolo11n_s2_x_noconcat sabah: mAP50 0.2102  (85 s)
+  [68/144] yolo11n_s2_x_nosilu test: mAP50 0.2881  (85 s)
+  [69/144] yolo11n_s2_x_nostem bentong: mAP50 0.1512  (87 s)
+  [70/144] yolo11n_s2_x_nostem sabah: mAP50 0.2334  (88 s)
+  [71/144] yolo11n_s2_x_nosilu bentong: mAP50 0.1524  (88 s)
+  [72/144] yolo11s_s0_x_noattn val: mAP50 0.2952  (96 s)
+  [73/144] yolo11s_s0_x_noattn test: mAP50 0.2598  (97 s)
+  [74/144] yolo11s_s0_x_convonly test: mAP50 0.2602  (99 s)
+  [75/144] yolo11n_s2_x_nosilu sabah: mAP50 0.2119  (100 s)
+  [76/144] yolo11s_s0_x_noattn bentong: mAP50 0.1462  (105 s)
+  [77/144] yolo11s_s0_x_noconcat bentong: mAP50 0.1469  (107 s)
+  [78/144] yolo11s_s0_x_convonly val: mAP50 0.2903  (108 s)
+  [79/144] yolo11s_s0_x_noconcat val: mAP50 0.2856  (109 s)
+  [80/144] yolo11s_s0_x_noconcat test: mAP50 0.2620  (110 s)
+  [81/144] yolo11s_s0_x_nohead val: mAP50 0.2976  (110 s)
+  [82/144] yolo11s_s0_x_nohead test: mAP50 0.2677  (114 s)
+  [83/144] yolo11s_s0_x_convonly bentong: mAP50 0.1531  (117 s)
+  [84/144] yolo11s_s0_x_noattn sabah: mAP50 0.2252  (117 s)
+  [85/144] yolo11s_s0_x_nohead bentong: mAP50 0.1554  (117 s)
+  [86/144] yolo11s_s0_x_nohead sabah: mAP50 0.2264  (126 s)
+  [87/144] yolo11s_s0_x_nostem val: mAP50 0.2985  (128 s)
+  [88/144] yolo11s_s0_x_noconcat sabah: mAP50 0.2228  (129 s)
+  [89/144] yolo11s_s0_x_nostem test: mAP50 0.2720  (130 s)
+  [90/144] yolo11s_s0_x_nostem bentong: mAP50 0.1431  (131 s)
+  [91/144] yolo11s_s0_x_nosilu val: mAP50 0.2915  (131 s)
+  [92/144] yolo11s_s0_x_convonly sabah: mAP50 0.2224  (133 s)
+  [93/144] yolo11s_s0_x_nosilu test: mAP50 0.2593  (137 s)
+  [94/144] yolo11s_s0_x_nosilu bentong: mAP50 0.1440  (140 s)
+  [95/144] yolo11s_s1_x_convonly val: mAP50 0.2807  (143 s)
+  [96/144] yolo11s_s0_x_nostem sabah: mAP50 0.2247  (145 s)
+  [97/144] yolo11s_s1_x_noattn val: mAP50 0.2847  (147 s)
+  [98/144] yolo11s_s1_x_noattn bentong: mAP50 0.1245  (149 s)
+  [99/144] yolo11s_s1_x_convonly test: mAP50 0.3054  (149 s)
+  [100/144] yolo11s_s1_x_noattn test: mAP50 0.2991  (149 s)
+  [101/144] yolo11s_s0_x_nosilu sabah: mAP50 0.2208  (150 s)
+  [102/144] yolo11s_s1_x_convonly bentong: mAP50 0.1263  (153 s)
+  [103/144] yolo11s_s1_x_noconcat val: mAP50 0.2866  (153 s)
+  [104/144] yolo11s_s1_x_noconcat test: mAP50 0.3001  (156 s)
+  [105/144] yolo11s_s1_x_convonly sabah: mAP50 0.2185  (160 s)
+  [106/144] yolo11s_s1_x_nohead val: mAP50 0.2872  (161 s)
+  [107/144] yolo11s_s1_x_noattn sabah: mAP50 0.2171  (163 s)
+  [108/144] yolo11s_s1_x_noconcat bentong: mAP50 0.1232  (164 s)
+  [109/144] yolo11s_s1_x_nohead test: mAP50 0.3022  (166 s)
+  [110/144] yolo11s_s1_x_nohead bentong: mAP50 0.1263  (168 s)
+  [111/144] yolo11s_s1_x_nostem val: mAP50 0.2926  (172 s)
+  [112/144] yolo11s_s1_x_nostem test: mAP50 0.3135  (175 s)
+  [113/144] yolo11s_s1_x_noconcat sabah: mAP50 0.2219  (175 s)
+  [114/144] yolo11s_s1_x_nosilu val: mAP50 0.2892  (176 s)
+  [115/144] yolo11s_s1_x_nosilu bentong: mAP50 0.1354  (176 s)
+  [116/144] yolo11s_s1_x_nostem bentong: mAP50 0.1371  (177 s)
+  [117/144] yolo11s_s1_x_nosilu test: mAP50 0.3000  (179 s)
+  [118/144] yolo11s_s1_x_nohead sabah: mAP50 0.2199  (184 s)
+  [119/144] yolo11s_s1_x_nostem sabah: mAP50 0.2399  (186 s)
+  [120/144] yolo11s_s1_x_nosilu sabah: mAP50 0.2196  (189 s)
+  [121/144] yolo11s_s2_x_noattn val: mAP50 0.2968  (190 s)
+  [122/144] yolo11s_s2_x_convonly val: mAP50 0.3000  (193 s)
+  [123/144] yolo11s_s2_x_convonly bentong: mAP50 0.1560  (193 s)
+  [124/144] yolo11s_s2_x_noconcat val: mAP50 0.3003  (194 s)
+  [125/144] yolo11s_s2_x_noattn test: mAP50 0.2871  (195 s)
+  [126/144] yolo11s_s2_x_convonly test: mAP50 0.2882  (196 s)
+  [127/144] yolo11s_s2_x_noconcat test: mAP50 0.2799  (196 s)
+  [128/144] yolo11s_s2_x_noattn bentong: mAP50 0.1607  (197 s)
+  [129/144] yolo11s_s2_x_nohead val: mAP50 0.3059  (203 s)
+  [130/144] yolo11s_s2_x_nohead test: mAP50 0.2830  (206 s)
+  [131/144] yolo11s_s2_x_noattn sabah: mAP50 0.2298  (208 s)
+  [132/144] yolo11s_s2_x_noconcat bentong: mAP50 0.1664  (209 s)
+  [133/144] yolo11s_s2_x_nostem val: mAP50 0.2967  (212 s)
+  [134/144] yolo11s_s2_x_nosilu val: mAP50 0.2987  (214 s)
+  [135/144] yolo11s_s2_x_nohead bentong: mAP50 0.1775  (216 s)
+  [136/144] yolo11s_s2_x_nostem test: mAP50 0.2921  (216 s)
+  [137/144] yolo11s_s2_x_nosilu test: mAP50 0.2814  (217 s)
+  [138/144] yolo11s_s2_x_noconcat sabah: mAP50 0.2293  (217 s)
+  [139/144] yolo11s_s2_x_convonly sabah: mAP50 0.2293  (219 s)
+  [140/144] yolo11s_s2_x_nostem bentong: mAP50 0.1630  (222 s)
+  [141/144] yolo11s_s2_x_nosilu bentong: mAP50 0.1630  (224 s)
+  [142/144] yolo11s_s2_x_nohead sabah: mAP50 0.2293  (226 s)
+  [143/144] yolo11s_s2_x_nostem sabah: mAP50 0.2306  (228 s)
+  [144/144] yolo11s_s2_x_nosilu sabah: mAP50 0.2306  (237 s)
+written results/summary.csv and results/per_class.csv
+
+yolo11n: damage (sd) / share of spt loss recovered
+set                   spt              spch        x_convonly          x_nosilu          x_noattn        x_noconcat          x_nohead          x_nostem
+val      +0.036(0.014)     +0.013(0.002) +6  +0.032(0.010) +1  +0.028(0.004) +2  +0.031(0.011) +1  +0.031(0.009) +1  +0.022(0.011) +3  +0.018(0.008) +5
+test     +0.031(0.004)     +0.020(0.007) +3  +0.035(0.007) -1  +0.034(0.004)  -  +0.029(0.009)  +  +0.027(0.007) +1  +0.030(0.004)  +  +0.016(0.010) +4
+sabah    +0.024(0.021)     +0.013(0.013) +4  +0.031(0.023) -2  +0.025(0.024)  -  +0.026(0.024)  -  +0.026(0.026)  -  +0.022(0.021) +1  +0.014(0.014) +4
+bentong  +0.006(0.018)     -0.001(0.014) +1  +0.016(0.019) -1  +0.006(0.018)  +  +0.007(0.019)  -  +0.010(0.012) -5  +0.006(0.017) +1  +0.005(0.013) +1
+
+yolo11s: damage (sd) / share of spt loss recovered
+set                   spt              spch        x_convonly          x_nosilu          x_noattn        x_noconcat          x_nohead          x_nostem
+val      +0.014(0.013)     +0.005(0.001) +6  +0.018(0.011) -2  +0.015(0.009)  -  +0.016(0.007) -1  +0.017(0.012) -2  +0.011(0.011) +1  +0.012(0.004) +1
+test     +0.025(0.003)     +0.004(0.002) +8  +0.020(0.004) +2  +0.024(0.005)  +  +0.022(0.007) +1  +0.024(0.006)  +  +0.020(0.008) +1  +0.012(0.004) +5
+sabah    +0.014(0.017)     +0.011(0.011) +2  +0.015(0.017)  -  +0.014(0.019)  -  +0.014(0.017)  -  +0.013(0.017)  +  +0.013(0.015)  +  +0.006(0.018) +5
+bentong  +0.009(0.008)     +0.002(0.007) +7  +0.011(0.008) -3  +0.009(0.003)  -  +0.013(0.004) -4  +0.011(0.006) -2  +0.003(0.011) +6  +0.009(0.004)  -

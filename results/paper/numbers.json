@@ -1,0 +1,49 @@
+{
+ "images": {
+  "train": 720,
+  "val": 152,
+  "test": 161,
+  "sabah": 281,
+  "bentong": 169
+ },
+ "groups": 191,
+ "sabah_trees": 13,
+ "bentong_trees": 8,
+ "fp16_max_abs_damage_all_cells": 0.0015917732832884852,
+ "idle_w": [
+  4.885,
+  4.822,
+  4.932,
+  4.914
+ ],
+ "temp_c_range": [
+  47.7,
+  80.1
+ ],
+ "throttled_flags": [
+  "0x0"
+ ],
+ "power_samples_per_block": [
+  29,
+  30
+ ],
+ "latency_temp_max": 77.9,
+ "shrink_cells_int8": 27,
+ "shrink_cells_rel_damage_up": 16,
+ "shrink_median_rel_full": 0.0422,
+ "shrink_median_rel_s050": 0.033,
+ "shrink_fp32_map": {
+  "bentong": 0.1564,
+  "bentong_s050": 0.0647,
+  "sabah": 0.2463,
+  "sabah_s050": 0.1906,
+  "test": 0.3083,
+  "test_s050": 0.2316
+ },
+ "boxes_in_levels": 79821,
+ "spearman_area_vs_P3_contrast_pt": 0.8337269024681573,
+ "pi_vs_server_max_map_diff": 0.00182,
+ "pi_vs_server_max_class_diff": 0.01204,
+ "coco_crosscheck_max_diff": 1.1102230246251563e-16,
+ "spt_full_map_max": 0.0
+}

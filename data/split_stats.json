@@ -1,0 +1,66 @@
+{
+ "params": {
+  "gap": 3,
+  "phash_max": 10,
+  "seed": 0
+ },
+ "images": {
+  "train": 720,
+  "val": 152,
+  "test": 161
+ },
+ "groups": 191,
+ "largest_group": 201,
+ "boxes": {
+  "train": {
+   "Algal": 1691,
+   "Leaf_rot": 416,
+   "Phomopsis": 5113,
+   "Psyllid": 2564,
+   "Psyllid_damage": 1606,
+   "leafhopper_damage": 95
+  },
+  "val": {
+   "Algal": 309,
+   "Leaf_rot": 77,
+   "Phomopsis": 762,
+   "Psyllid": 453,
+   "Psyllid_damage": 335,
+   "leafhopper_damage": 20
+  },
+  "test": {
+   "Algal": 312,
+   "Leaf_rot": 77,
+   "Phomopsis": 752,
+   "Psyllid": 455,
+   "Psyllid_damage": 317,
+   "leafhopper_damage": 19
+  }
+ },
+ "box_share": {
+  "train": {
+   "Algal": 0.731,
+   "Leaf_rot": 0.73,
+   "Phomopsis": 0.772,
+   "Psyllid": 0.738,
+   "Psyllid_damage": 0.711,
+   "leafhopper_damage": 0.709
+  },
+  "val": {
+   "Algal": 0.134,
+   "Leaf_rot": 0.135,
+   "Phomopsis": 0.115,
+   "Psyllid": 0.13,
+   "Psyllid_damage": 0.148,
+   "leafhopper_damage": 0.149
+  },
+  "test": {
+   "Algal": 0.135,
+   "Leaf_rot": 0.135,
+   "Phomopsis": 0.113,
+   "Psyllid": 0.131,
+   "Psyllid_damage": 0.14,
+   "leafhopper_damage": 0.142
+  }
+ }
+}

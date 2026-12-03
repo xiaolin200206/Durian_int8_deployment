@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Static INT8 deployment of YOLO11 lesion detectors on a Raspberry Pi 5 for durian orchard scouting"
+authors:
+  - family-names: Lim
+    given-names: Ding Shan
+    affiliation: SnapDurian, Malaysia
+date-released: 2026-12-03
+license: MIT

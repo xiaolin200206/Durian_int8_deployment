@@ -1,0 +1,68 @@
+nohup: ignoring input
+Preprocessing 161 images once...
+UPS ready: 16.430 V, -0.345 A, 5.660 W, 93%
+Trial 0: idle baseline for 60 s...
+Idle battery power: 4.885 W
+[1/162] trial 0 yolo11n_s1_spch.onnx 736 inf, 12.27 fps, 11.336 W, 0.9242 J/inf, 74.1 C
+[2/162] trial 0 yolo11s_s2_spch.onnx 376 inf, 6.25 fps, 11.920 W, 1.9061 J/inf, 76.3 C
+[3/162] trial 0 yolo11n_s0_spch.onnx 734 inf, 12.22 fps, 11.752 W, 0.9614 J/inf, 76.3 C
+[4/162] trial 0 yolo11n_s2_fp32.onnx 431 inf, 7.18 fps, 12.138 W, 1.6917 J/inf, 77.4 C
+Cooling: 75.7 C > 75.0 C
+[5/162] trial 0 yolo11n_s1_spc.onnx 950 inf, 15.82 fps, 11.044 W, 0.6982 J/inf, 74.7 C
+[6/162] trial 0 yolo11s_s1_fp16.onnx 148 inf, 2.45 fps, 11.520 W, 4.6974 J/inf, 75.2 C
+[7/162] trial 0 yolo11n_s1_fp32.onnx 429 inf, 7.15 fps, 12.108 W, 1.6943 J/inf, 77.9 C
+Cooling: 75.7 C > 75.0 C
+[8/162] trial 0 yolo11n_s2_dyn.onnx 388 inf, 6.47 fps, 10.486 W, 1.6220 J/inf, 72.5 C
+[9/162] trial 0 yolo11s_s0_fp32.onnx 170 inf, 2.82 fps, 12.640 W, 4.4837 J/inf, 80.1 C
+Cooling: 77.4 C > 75.0 C
+[10/162] trial 0 yolo11n_s2_spt.onnx 948 inf, 15.80 fps, 11.200 W, 0.7089 J/inf, 73.6 C
+[11/162] trial 0 yolo11n_s0_spt.onnx 949 inf, 15.81 fps, 11.135 W, 0.7043 J/inf, 74.7 C
+[12/162] trial 0 yolo11n_s1_dyn.onnx 386 inf, 6.43 fps, 10.514 W, 1.6351 J/inf, 73.0 C
+[13/162] trial 0 yolo11m_s1_fp16.onnx 56 inf, 0.92 fps, 11.897 W, 12.8793 J/inf, 76.8 C
+[14/162] trial 0 yolo11s_s1_spt.onnx 468 inf, 7.80 fps, 11.642 W, 1.4932 J/inf, 76.8 C
+[15/162] trial 0 yolo11s_s1_dyn.onnx 177 inf, 2.94 fps, 10.496 W, 3.5747 J/inf, 73.6 C
+[16/162] trial 0 yolo11s_s0_dyn.onnx 177 inf, 2.94 fps, 10.512 W, 3.5804 J/inf, 73.0 C
+[17/162] trial 0 yolo11s_s2_fp16.onnx 148 inf, 2.45 fps, 11.569 W, 4.7188 J/inf, 75.7 C
+[18/162] trial 0 yolo11m_s0_fp16.onnx 56 inf, 0.92 fps, 11.905 W, 12.8836 J/inf, 76.8 C
+Cooling: 75.2 C > 75.0 C
+[19/162] trial 0 yolo11m_s2_fp16.onnx 56 inf, 0.92 fps, 11.897 W, 12.9634 J/inf, 76.8 C
+Cooling: 75.7 C > 75.0 C
+[20/162] trial 0 yolo11s_s1_spch.onnx 370 inf, 6.16 fps, 11.943 W, 1.9391 J/inf, 77.4 C
+Cooling: 75.7 C > 75.0 C
+[21/162] trial 0 yolo11s_s2_spc.onnx 477 inf, 7.94 fps, 11.623 W, 1.4646 J/inf, 76.3 C
+Cooling: 75.2 C > 75.0 C
+[22/162] trial 0 yolo11s_s1_fp32.onnx 171 inf, 2.84 fps, 12.548 W, 4.4212 J/inf, 79.6 C
+Cooling: 77.4 C > 75.0 C
+[23/162] trial 0 yolo11m_s0_dyn.onnx 74 inf, 1.22 fps, 10.478 W, 8.6020 J/inf, 72.5 C
+[24/162] trial 0 yolo11s_s1_spc.onnx 473 inf, 7.88 fps, 11.658 W, 1.4803 J/inf, 76.3 C
+[25/162] trial 0 yolo11m_s2_spt.onnx 209 inf, 3.48 fps, 12.284 W, 3.5265 J/inf, 78.5 C
+Cooling: 75.7 C > 75.0 C
+[26/162] trial 0 yolo11s_s0_spch.onnx 376 inf, 6.25 fps, 11.937 W, 1.9088 J/inf, 77.4 C
+Cooling: 75.2 C > 75.0 C
+[27/162] trial 0 yolo11n_s2_spc.onnx 953 inf, 15.87 fps, 11.021 W, 0.6945 J/inf, 75.2 C
+[28/162] trial 0 yolo11m_s0_spc.onnx 207 inf, 3.45 fps, 12.312 W, 3.5734 J/inf, 79.6 C
+Cooling: 76.3 C > 75.0 C
+[29/162] trial 0 yolo11n_s2_fp16.onnx 351 inf, 5.85 fps, 11.062 W, 1.8911 J/inf, 74.1 C
+[30/162] trial 0 yolo11n_s0_dyn.onnx 390 inf, 6.50 fps, 10.521 W, 1.6196 J/inf, 73.0 C
+[31/162] trial 0 yolo11s_s0_fp16.onnx 147 inf, 2.44 fps, 11.490 W, 4.7129 J/inf, 75.7 C
+[32/162] trial 0 yolo11s_s0_spt.onnx 474 inf, 7.89 fps, 11.591 W, 1.4699 J/inf, 76.3 C
+[33/162] trial 0 yolo11n_s1_fp16.onnx 347 inf, 5.78 fps, 11.047 W, 1.9102 J/inf, 74.7 C
+[34/162] trial 0 yolo11m_s2_spch.onnx 165 inf, 2.74 fps, 12.426 W, 4.5360 J/inf, 78.5 C
+Cooling: 77.4 C > 75.0 C
+[35/162] trial 0 yolo11n_s0_spc.onnx 939 inf, 15.65 fps, 11.113 W, 0.7101 J/inf, 75.2 C
+[36/162] trial 0 yolo11n_s2_spch.onnx 728 inf, 12.12 fps, 11.775 W, 0.9718 J/inf, 76.8 C
+Cooling: 75.2 C > 75.0 C
+[37/162] trial 0 yolo11s_s2_dyn.onnx 178 inf, 2.96 fps, 10.458 W, 3.5381 J/inf, 73.0 C
+[38/162] trial 0 yolo11n_s0_fp16.onnx 350 inf, 5.82 fps, 10.991 W, 1.8884 J/inf, 75.2 C
+[39/162] trial 0 yolo11m_s1_dyn.onnx 73 inf, 1.21 fps, 10.489 W, 8.6577 J/inf, 73.0 C
+[40/162] trial 0 yolo11s_s0_spc.onnx 472 inf, 7.86 fps, 11.611 W, 1.4780 J/inf, 76.3 C
+[41/162] trial 0 yolo11m_s1_spt.onnx 209 inf, 3.47 fps, 12.271 W, 3.5386 J/inf, 78.5 C
+Cooling: 76.8 C > 75.0 C
+[42/162] trial 0 yolo11n_s1_spt.onnx 948 inf, 15.80 fps, 11.054 W, 0.6996 J/inf, 73.6 C
+Traceback (most recent call last):
+  File "/home/raspberry/quant_pi5/measure_energy_pi5.py", line 589, in <module>
+    main()
+    ~~~~^^
+  File "/home/raspberry/quant_pi5/measure_energy_pi5.py", line 526, in main
+    raise RuntimeError(f"Throttle/undervoltage detected: {after['throttled']}")
+RuntimeError: Throttle/undervoltage detected: 0x80000

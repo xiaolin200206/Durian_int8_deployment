@@ -1,0 +1,136 @@
+== yolo11m_s0
+   fp32: 80.44 MB, 0.1 s
+   fp16: 40.27 MB, 1.5 s
+   dyn: 20.56 MB, 0.9 s
+   spt: 20.74 MB, 382.9 s
+   spc: 21.04 MB, 368.7 s
+   spch: 25.15 MB, 364.9 s
+   spt_full: 20.68 MB, 369.1 s
+   check fp32: ok=True max class score 0.830 max |diff| 0.000
+   check fp16: ok=True max class score 0.830 max |diff| 0.002
+   check dyn: ok=True max class score 0.798 max |diff| 0.166
+   check spt: ok=True max class score 0.800 max |diff| 0.274
+   check spc: ok=True max class score 0.830 max |diff| 0.269
+   check spch: ok=True max class score 0.840 max |diff| 0.235
+   check spt_full: ok=True max class score 0.000 max |diff| 0.830   (collapse expected: diagnostic format)
+== yolo11m_s1
+   fp32: 80.44 MB, 0.2 s
+   fp16: 40.27 MB, 1.8 s
+   dyn: 20.56 MB, 0.8 s
+   spt: 20.74 MB, 434.8 s
+   spc: 21.04 MB, 411.7 s
+   spch: 25.15 MB, 396.6 s
+   spt_full: 20.68 MB, 397.6 s
+   check fp32: ok=True max class score 0.853 max |diff| 0.000
+   check fp16: ok=True max class score 0.853 max |diff| 0.004
+   check dyn: ok=True max class score 0.865 max |diff| 0.279
+   check spt: ok=True max class score 0.876 max |diff| 0.460
+   check spc: ok=True max class score 0.850 max |diff| 0.154
+   check spch: ok=True max class score 0.849 max |diff| 0.096
+   check spt_full: ok=True max class score 0.000 max |diff| 0.853   (collapse expected: diagnostic format)
+== yolo11m_s2
+   fp32: 80.44 MB, 0.2 s
+   fp16: 40.27 MB, 2.0 s
+   dyn: 20.56 MB, 0.8 s
+   spt: 20.74 MB, 399.9 s
+   spc: 21.04 MB, 399.2 s
+   spch: 25.15 MB, 412.7 s
+   spt_full: 20.68 MB, 363.0 s
+   check fp32: ok=True max class score 0.874 max |diff| 0.000
+   check fp16: ok=True max class score 0.874 max |diff| 0.005
+   check dyn: ok=True max class score 0.881 max |diff| 0.196
+   check spt: ok=True max class score 0.892 max |diff| 0.326
+   check spc: ok=True max class score 0.872 max |diff| 0.102
+   check spch: ok=True max class score 0.878 max |diff| 0.091
+   check spt_full: ok=True max class score 0.000 max |diff| 0.874   (collapse expected: diagnostic format)
+== yolo11n_s0
+   fp32: 10.67 MB, 0.0 s
+   fp16: 5.37 MB, 0.2 s
+   dyn: 3.01 MB, 0.2 s
+   spt: 3.15 MB, 135.6 s
+   spc: 3.26 MB, 136.9 s
+   spch: 4.5 MB, 152.5 s
+   spt_full: 3.09 MB, 157.4 s
+   check fp32: ok=True max class score 0.833 max |diff| 0.000
+   check fp16: ok=True max class score 0.833 max |diff| 0.002
+   check dyn: ok=True max class score 0.836 max |diff| 0.182
+   check spt: ok=True max class score 0.815 max |diff| 0.221
+   check spc: ok=True max class score 0.815 max |diff| 0.210
+   check spch: ok=True max class score 0.850 max |diff| 0.229
+   check spt_full: ok=True max class score 0.000 max |diff| 0.833   (collapse expected: diagnostic format)
+== yolo11n_s1
+   fp32: 10.67 MB, 0.0 s
+   fp16: 5.37 MB, 0.2 s
+   dyn: 3.01 MB, 0.3 s
+   spt: 3.15 MB, 133.6 s
+   spc: 3.26 MB, 148.5 s
+   spch: 4.5 MB, 134.5 s
+   spt_full: 3.09 MB, 132.0 s
+   check fp32: ok=True max class score 0.926 max |diff| 0.000
+   check fp16: ok=True max class score 0.926 max |diff| 0.003
+   check dyn: ok=True max class score 0.928 max |diff| 0.238
+   check spt: ok=True max class score 0.928 max |diff| 0.353
+   check spc: ok=True max class score 0.928 max |diff| 0.215
+   check spch: ok=True max class score 0.926 max |diff| 0.289
+   check spt_full: ok=True max class score 0.000 max |diff| 0.926   (collapse expected: diagnostic format)
+== yolo11n_s2
+   fp32: 10.67 MB, 0.0 s
+   fp16: 5.37 MB, 0.2 s
+   dyn: 3.01 MB, 0.2 s
+   spt: 3.15 MB, 130.4 s
+   spc: 3.26 MB, 133.2 s
+   spch: 4.5 MB, 131.5 s
+   spt_full: 3.09 MB, 133.6 s
+   check fp32: ok=True max class score 0.919 max |diff| 0.000
+   check fp16: ok=True max class score 0.919 max |diff| 0.003
+   check dyn: ok=True max class score 0.902 max |diff| 0.229
+   check spt: ok=True max class score 0.895 max |diff| 0.283
+   check spc: ok=True max class score 0.907 max |diff| 0.242
+   check spch: ok=True max class score 0.921 max |diff| 0.187
+   check spt_full: ok=True max class score 0.000 max |diff| 0.919   (collapse expected: diagnostic format)
+== yolo11s_s0
+   fp32: 37.94 MB, 0.1 s
+   fp16: 19.0 MB, 0.5 s
+   dyn: 9.85 MB, 0.4 s
+   spt: 9.99 MB, 190.7 s
+   spc: 10.19 MB, 195.5 s
+   spch: 12.54 MB, 188.9 s
+   spt_full: 9.93 MB, 194.8 s
+   check fp32: ok=True max class score 0.870 max |diff| 0.000
+   check fp16: ok=True max class score 0.871 max |diff| 0.003
+   check dyn: ok=True max class score 0.858 max |diff| 0.159
+   check spt: ok=True max class score 0.793 max |diff| 0.145
+   check spc: ok=True max class score 0.808 max |diff| 0.189
+   check spch: ok=True max class score 0.866 max |diff| 0.166
+   check spt_full: ok=True max class score 0.000 max |diff| 0.870   (collapse expected: diagnostic format)
+== yolo11s_s1
+   fp32: 37.94 MB, 0.1 s
+   fp16: 19.0 MB, 0.5 s
+   dyn: 9.85 MB, 0.4 s
+   spt: 9.99 MB, 191.2 s
+   spc: 10.19 MB, 192.3 s
+   spch: 12.54 MB, 189.7 s
+   spt_full: 9.93 MB, 200.6 s
+   check fp32: ok=True max class score 0.820 max |diff| 0.000
+   check fp16: ok=True max class score 0.820 max |diff| 0.012
+   check dyn: ok=True max class score 0.823 max |diff| 0.383
+   check spt: ok=True max class score 0.818 max |diff| 0.449
+   check spc: ok=True max class score 0.818 max |diff| 0.438
+   check spch: ok=True max class score 0.845 max |diff| 0.341
+   check spt_full: ok=True max class score 0.000 max |diff| 0.820   (collapse expected: diagnostic format)
+== yolo11s_s2
+   fp32: 37.94 MB, 0.1 s
+   fp16: 19.0 MB, 0.8 s
+   dyn: 9.85 MB, 0.5 s
+   spt: 9.99 MB, 197.5 s
+   spc: 10.19 MB, 215.1 s
+   spch: 12.54 MB, 218.0 s
+   spt_full: 9.93 MB, 210.1 s
+   check fp32: ok=True max class score 0.860 max |diff| 0.000
+   check fp16: ok=True max class score 0.860 max |diff| 0.004
+   check dyn: ok=True max class score 0.821 max |diff| 0.319
+   check spt: ok=True max class score 0.820 max |diff| 0.320
+   check spc: ok=True max class score 0.844 max |diff| 0.192
+   check spch: ok=True max class score 0.857 max |diff| 0.399
+   check spt_full: ok=True max class score 0.000 max |diff| 0.860   (collapse expected: diagnostic format)
+written quant/quant_manifest.json

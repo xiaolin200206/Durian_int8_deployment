@@ -1,0 +1,285 @@
+mechanism: running on cuda
+mech/levels_yolo11m_s0_test.csv: 1932 boxes
+mech/levels_yolo11m_s0_sabah.csv: 3400 boxes
+Traceback (most recent call last):
+  File "/root/autodl-tmp/quant_v2/mechanism.py", line 341, in <module>
+    main()
+  File "/root/autodl-tmp/quant_v2/mechanism.py", line 337, in main
+    {"shrink": cmd_shrink, "levels": cmd_levels, "simq": cmd_simq}[a.cmd](a)
+  File "/root/autodl-tmp/quant_v2/mechanism.py", line 236, in cmd_levels
+    peak = patch.max(axis=(1, 2)) - bg
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/numpy/_core/_methods.py", line 43, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: zero-size array to reduction operation maximum which has no identity
+mechanism: running on cuda
+mech/levels_yolo11m_s0_test.csv: 1932 boxes
+mech/levels_yolo11m_s0_sabah.csv: 3400 boxes
+mech/levels_yolo11m_s0_bentong.csv: 3537 boxes
+mechanism: running on cuda
+yolo11m_s0 fp32     test     mAP50 0.3019
+yolo11m_s0 fp32     sabah    mAP50 0.2538
+yolo11m_s0 fp32     bentong  mAP50 0.1635
+yolo11m_s0 fp32     test_s050 mAP50 0.2495
+yolo11m_s0 fp32     sabah_s050 mAP50 0.1804
+yolo11m_s0 fp32     bentong_s050 mAP50 0.0759
+yolo11m_s0 w8       test     mAP50 0.3064
+yolo11m_s0 w8       sabah    mAP50 0.2564
+yolo11m_s0 w8       bentong  mAP50 0.1651
+yolo11m_s0 w8       test_s050 mAP50 0.2431
+yolo11m_s0 w8       sabah_s050 mAP50 0.1840
+yolo11m_s0 w8       bentong_s050 mAP50 0.0751
+yolo11m_s0 w8a8_pt  test     mAP50 0.3032
+yolo11m_s0 w8a8_pt  sabah    mAP50 0.2511
+yolo11m_s0 w8a8_pt  bentong  mAP50 0.1605
+yolo11m_s0 w8a8_pt  test_s050 mAP50 0.2415
+yolo11m_s0 w8a8_pt  sabah_s050 mAP50 0.1744
+yolo11m_s0 w8a8_pt  bentong_s050 mAP50 0.0733
+yolo11m_s0 w8a8_pc  test     mAP50 0.3071
+yolo11m_s0 w8a8_pc  sabah    mAP50 0.2555
+yolo11m_s0 w8a8_pc  bentong  mAP50 0.1641
+yolo11m_s0 w8a8_pc  test_s050 mAP50 0.2436
+yolo11m_s0 w8a8_pc  sabah_s050 mAP50 0.1809
+yolo11m_s0 w8a8_pc  bentong_s050 mAP50 0.0726
+written mech/simq_yolo11m_s0.csv
+mechanism: running on cuda
+mech/levels_yolo11m_s1_test.csv: 1932 boxes
+mech/levels_yolo11m_s1_sabah.csv: 3400 boxes
+mech/levels_yolo11m_s1_bentong.csv: 3537 boxes
+mechanism: running on cuda
+yolo11m_s1 fp32     test     mAP50 0.3304
+yolo11m_s1 fp32     sabah    mAP50 0.2489
+yolo11m_s1 fp32     bentong  mAP50 0.1504
+yolo11m_s1 fp32     test_s050 mAP50 0.2568
+yolo11m_s1 fp32     sabah_s050 mAP50 0.1967
+yolo11m_s1 fp32     bentong_s050 mAP50 0.0643
+yolo11m_s1 w8       test     mAP50 0.3269
+yolo11m_s1 w8       sabah    mAP50 0.2515
+yolo11m_s1 w8       bentong  mAP50 0.1466
+yolo11m_s1 w8       test_s050 mAP50 0.2542
+yolo11m_s1 w8       sabah_s050 mAP50 0.1984
+yolo11m_s1 w8       bentong_s050 mAP50 0.0657
+yolo11m_s1 w8a8_pt  test     mAP50 0.3333
+yolo11m_s1 w8a8_pt  sabah    mAP50 0.2518
+yolo11m_s1 w8a8_pt  bentong  mAP50 0.1438
+yolo11m_s1 w8a8_pt  test_s050 mAP50 0.2623
+yolo11m_s1 w8a8_pt  sabah_s050 mAP50 0.1906
+yolo11m_s1 w8a8_pt  bentong_s050 mAP50 0.0642
+yolo11m_s1 w8a8_pc  test     mAP50 0.3276
+yolo11m_s1 w8a8_pc  sabah    mAP50 0.2507
+yolo11m_s1 w8a8_pc  bentong  mAP50 0.1447
+yolo11m_s1 w8a8_pc  test_s050 mAP50 0.2568
+yolo11m_s1 w8a8_pc  sabah_s050 mAP50 0.1975
+yolo11m_s1 w8a8_pc  bentong_s050 mAP50 0.0648
+written mech/simq_yolo11m_s1.csv
+mechanism: running on cuda
+mech/levels_yolo11m_s2_test.csv: 1932 boxes
+mech/levels_yolo11m_s2_sabah.csv: 3400 boxes
+mech/levels_yolo11m_s2_bentong.csv: 3537 boxes
+mechanism: running on cuda
+yolo11m_s2 fp32     test     mAP50 0.2796
+yolo11m_s2 fp32     sabah    mAP50 0.2565
+yolo11m_s2 fp32     bentong  mAP50 0.1747
+yolo11m_s2 fp32     test_s050 mAP50 0.2408
+yolo11m_s2 fp32     sabah_s050 mAP50 0.1983
+yolo11m_s2 fp32     bentong_s050 mAP50 0.0742
+yolo11m_s2 w8       test     mAP50 0.2760
+yolo11m_s2 w8       sabah    mAP50 0.2603
+yolo11m_s2 w8       bentong  mAP50 0.1735
+yolo11m_s2 w8       test_s050 mAP50 0.2403
+yolo11m_s2 w8       sabah_s050 mAP50 0.2013
+yolo11m_s2 w8       bentong_s050 mAP50 0.0734
+yolo11m_s2 w8a8_pt  test     mAP50 0.2753
+yolo11m_s2 w8a8_pt  sabah    mAP50 0.2547
+yolo11m_s2 w8a8_pt  bentong  mAP50 0.1727
+yolo11m_s2 w8a8_pt  test_s050 mAP50 0.2411
+yolo11m_s2 w8a8_pt  sabah_s050 mAP50 0.1940
+yolo11m_s2 w8a8_pt  bentong_s050 mAP50 0.0716
+yolo11m_s2 w8a8_pc  test     mAP50 0.2787
+yolo11m_s2 w8a8_pc  sabah    mAP50 0.2592
+yolo11m_s2 w8a8_pc  bentong  mAP50 0.1729
+yolo11m_s2 w8a8_pc  test_s050 mAP50 0.2421
+yolo11m_s2 w8a8_pc  sabah_s050 mAP50 0.1987
+yolo11m_s2 w8a8_pc  bentong_s050 mAP50 0.0731
+written mech/simq_yolo11m_s2.csv
+mechanism: running on cuda
+mech/levels_yolo11n_s0_test.csv: 1932 boxes
+mech/levels_yolo11n_s0_sabah.csv: 3400 boxes
+mech/levels_yolo11n_s0_bentong.csv: 3537 boxes
+mechanism: running on cuda
+yolo11n_s0 fp32     test     mAP50 0.2963
+yolo11n_s0 fp32     sabah    mAP50 0.2310
+yolo11n_s0 fp32     bentong  mAP50 0.1399
+yolo11n_s0 fp32     test_s050 mAP50 0.2060
+yolo11n_s0 fp32     sabah_s050 mAP50 0.1718
+yolo11n_s0 fp32     bentong_s050 mAP50 0.0504
+yolo11n_s0 w8       test     mAP50 0.2899
+yolo11n_s0 w8       sabah    mAP50 0.2300
+yolo11n_s0 w8       bentong  mAP50 0.1469
+yolo11n_s0 w8       test_s050 mAP50 0.2026
+yolo11n_s0 w8       sabah_s050 mAP50 0.1720
+yolo11n_s0 w8       bentong_s050 mAP50 0.0502
+yolo11n_s0 w8a8_pt  test     mAP50 0.2835
+yolo11n_s0 w8a8_pt  sabah    mAP50 0.2354
+yolo11n_s0 w8a8_pt  bentong  mAP50 0.1477
+yolo11n_s0 w8a8_pt  test_s050 mAP50 0.1947
+yolo11n_s0 w8a8_pt  sabah_s050 mAP50 0.1785
+yolo11n_s0 w8a8_pt  bentong_s050 mAP50 0.0520
+yolo11n_s0 w8a8_pc  test     mAP50 0.2888
+yolo11n_s0 w8a8_pc  sabah    mAP50 0.2365
+yolo11n_s0 w8a8_pc  bentong  mAP50 0.1435
+yolo11n_s0 w8a8_pc  test_s050 mAP50 0.2029
+yolo11n_s0 w8a8_pc  sabah_s050 mAP50 0.1711
+yolo11n_s0 w8a8_pc  bentong_s050 mAP50 0.0505
+written mech/simq_yolo11n_s0.csv
+mechanism: running on cuda
+mech/levels_yolo11n_s1_test.csv: 1932 boxes
+mech/levels_yolo11n_s1_sabah.csv: 3400 boxes
+mech/levels_yolo11n_s1_bentong.csv: 3537 boxes
+mechanism: running on cuda
+yolo11n_s1 fp32     test     mAP50 0.3260
+yolo11n_s1 fp32     sabah    mAP50 0.2585
+yolo11n_s1 fp32     bentong  mAP50 0.1428
+yolo11n_s1 fp32     test_s050 mAP50 0.1899
+yolo11n_s1 fp32     sabah_s050 mAP50 0.1838
+yolo11n_s1 fp32     bentong_s050 mAP50 0.0516
+yolo11n_s1 w8       test     mAP50 0.3206
+yolo11n_s1 w8       sabah    mAP50 0.2584
+yolo11n_s1 w8       bentong  mAP50 0.1445
+yolo11n_s1 w8       test_s050 mAP50 0.1891
+yolo11n_s1 w8       sabah_s050 mAP50 0.1813
+yolo11n_s1 w8       bentong_s050 mAP50 0.0505
+yolo11n_s1 w8a8_pt  test     mAP50 0.3116
+yolo11n_s1 w8a8_pt  sabah    mAP50 0.2423
+yolo11n_s1 w8a8_pt  bentong  mAP50 0.1419
+yolo11n_s1 w8a8_pt  test_s050 mAP50 0.1882
+yolo11n_s1 w8a8_pt  sabah_s050 mAP50 0.1788
+yolo11n_s1 w8a8_pt  bentong_s050 mAP50 0.0582
+yolo11n_s1 w8a8_pc  test     mAP50 0.3191
+yolo11n_s1 w8a8_pc  sabah    mAP50 0.2632
+yolo11n_s1 w8a8_pc  bentong  mAP50 0.1437
+yolo11n_s1 w8a8_pc  test_s050 mAP50 0.1899
+yolo11n_s1 w8a8_pc  sabah_s050 mAP50 0.1689
+yolo11n_s1 w8a8_pc  bentong_s050 mAP50 0.0513
+written mech/simq_yolo11n_s1.csv
+mechanism: running on cuda
+mech/levels_yolo11n_s2_test.csv: 1932 boxes
+mech/levels_yolo11n_s2_sabah.csv: 3400 boxes
+mech/levels_yolo11n_s2_bentong.csv: 3537 boxes
+mechanism: running on cuda
+yolo11n_s2 fp32     test     mAP50 0.3270
+yolo11n_s2 fp32     sabah    mAP50 0.2539
+yolo11n_s2 fp32     bentong  mAP50 0.1664
+yolo11n_s2 fp32     test_s050 mAP50 0.2199
+yolo11n_s2 fp32     sabah_s050 mAP50 0.2083
+yolo11n_s2 fp32     bentong_s050 mAP50 0.0477
+yolo11n_s2 w8       test     mAP50 0.3282
+yolo11n_s2 w8       sabah    mAP50 0.2573
+yolo11n_s2 w8       bentong  mAP50 0.1715
+yolo11n_s2 w8       test_s050 mAP50 0.2246
+yolo11n_s2 w8       sabah_s050 mAP50 0.2087
+yolo11n_s2 w8       bentong_s050 mAP50 0.0463
+yolo11n_s2 w8a8_pt  test     mAP50 0.3272
+yolo11n_s2 w8a8_pt  sabah    mAP50 0.2474
+yolo11n_s2 w8a8_pt  bentong  mAP50 0.1704
+yolo11n_s2 w8a8_pt  test_s050 mAP50 0.2275
+yolo11n_s2 w8a8_pt  sabah_s050 mAP50 0.1958
+yolo11n_s2 w8a8_pt  bentong_s050 mAP50 0.0428
+yolo11n_s2 w8a8_pc  test     mAP50 0.3260
+yolo11n_s2 w8a8_pc  sabah    mAP50 0.2568
+yolo11n_s2 w8a8_pc  bentong  mAP50 0.1732
+yolo11n_s2 w8a8_pc  test_s050 mAP50 0.2215
+yolo11n_s2 w8a8_pc  sabah_s050 mAP50 0.2026
+yolo11n_s2 w8a8_pc  bentong_s050 mAP50 0.0450
+written mech/simq_yolo11n_s2.csv
+mechanism: running on cuda
+mech/levels_yolo11s_s0_test.csv: 1932 boxes
+mech/levels_yolo11s_s0_sabah.csv: 3400 boxes
+mech/levels_yolo11s_s0_bentong.csv: 3537 boxes
+mechanism: running on cuda
+yolo11s_s0 fp32     test     mAP50 0.2799
+yolo11s_s0 fp32     sabah    mAP50 0.2515
+yolo11s_s0 fp32     bentong  mAP50 0.1553
+yolo11s_s0 fp32     test_s050 mAP50 0.2208
+yolo11s_s0 fp32     sabah_s050 mAP50 0.1886
+yolo11s_s0 fp32     bentong_s050 mAP50 0.0696
+yolo11s_s0 w8       test     mAP50 0.2704
+yolo11s_s0 w8       sabah    mAP50 0.2431
+yolo11s_s0 w8       bentong  mAP50 0.1528
+yolo11s_s0 w8       test_s050 mAP50 0.2209
+yolo11s_s0 w8       sabah_s050 mAP50 0.1892
+yolo11s_s0 w8       bentong_s050 mAP50 0.0701
+yolo11s_s0 w8a8_pt  test     mAP50 0.2685
+yolo11s_s0 w8a8_pt  sabah    mAP50 0.2359
+yolo11s_s0 w8a8_pt  bentong  mAP50 0.1509
+yolo11s_s0 w8a8_pt  test_s050 mAP50 0.2194
+yolo11s_s0 w8a8_pt  sabah_s050 mAP50 0.1830
+yolo11s_s0 w8a8_pt  bentong_s050 mAP50 0.0680
+yolo11s_s0 w8a8_pc  test     mAP50 0.2783
+yolo11s_s0 w8a8_pc  sabah    mAP50 0.2402
+yolo11s_s0 w8a8_pc  bentong  mAP50 0.1507
+yolo11s_s0 w8a8_pc  test_s050 mAP50 0.2215
+yolo11s_s0 w8a8_pc  sabah_s050 mAP50 0.1834
+yolo11s_s0 w8a8_pc  bentong_s050 mAP50 0.0695
+written mech/simq_yolo11s_s0.csv
+mechanism: running on cuda
+mech/levels_yolo11s_s1_test.csv: 1932 boxes
+mech/levels_yolo11s_s1_sabah.csv: 3400 boxes
+mech/levels_yolo11s_s1_bentong.csv: 3537 boxes
+mechanism: running on cuda
+yolo11s_s1 fp32     test     mAP50 0.3296
+yolo11s_s1 fp32     sabah    mAP50 0.2379
+yolo11s_s1 fp32     bentong  mAP50 0.1415
+yolo11s_s1 fp32     test_s050 mAP50 0.2493
+yolo11s_s1 fp32     sabah_s050 mAP50 0.2033
+yolo11s_s1 fp32     bentong_s050 mAP50 0.0679
+yolo11s_s1 w8       test     mAP50 0.3270
+yolo11s_s1 w8       sabah    mAP50 0.2359
+yolo11s_s1 w8       bentong  mAP50 0.1432
+yolo11s_s1 w8       test_s050 mAP50 0.2517
+yolo11s_s1 w8       sabah_s050 mAP50 0.1996
+yolo11s_s1 w8       bentong_s050 mAP50 0.0665
+yolo11s_s1 w8a8_pt  test     mAP50 0.3232
+yolo11s_s1 w8a8_pt  sabah    mAP50 0.2383
+yolo11s_s1 w8a8_pt  bentong  mAP50 0.1403
+yolo11s_s1 w8a8_pt  test_s050 mAP50 0.2467
+yolo11s_s1 w8a8_pt  sabah_s050 mAP50 0.1938
+yolo11s_s1 w8a8_pt  bentong_s050 mAP50 0.0675
+yolo11s_s1 w8a8_pc  test     mAP50 0.3279
+yolo11s_s1 w8a8_pc  sabah    mAP50 0.2347
+yolo11s_s1 w8a8_pc  bentong  mAP50 0.1428
+yolo11s_s1 w8a8_pc  test_s050 mAP50 0.2492
+yolo11s_s1 w8a8_pc  sabah_s050 mAP50 0.1974
+yolo11s_s1 w8a8_pc  bentong_s050 mAP50 0.0666
+written mech/simq_yolo11s_s1.csv
+mechanism: running on cuda
+mech/levels_yolo11s_s2_test.csv: 1932 boxes
+mech/levels_yolo11s_s2_sabah.csv: 3400 boxes
+mech/levels_yolo11s_s2_bentong.csv: 3537 boxes
+mechanism: running on cuda
+yolo11s_s2 fp32     test     mAP50 0.3040
+yolo11s_s2 fp32     sabah    mAP50 0.2247
+yolo11s_s2 fp32     bentong  mAP50 0.1727
+yolo11s_s2 fp32     test_s050 mAP50 0.2517
+yolo11s_s2 fp32     sabah_s050 mAP50 0.1838
+yolo11s_s2 fp32     bentong_s050 mAP50 0.0809
+yolo11s_s2 w8       test     mAP50 0.3041
+yolo11s_s2 w8       sabah    mAP50 0.2218
+yolo11s_s2 w8       bentong  mAP50 0.1709
+yolo11s_s2 w8       test_s050 mAP50 0.2523
+yolo11s_s2 w8       sabah_s050 mAP50 0.1787
+yolo11s_s2 w8       bentong_s050 mAP50 0.0776
+yolo11s_s2 w8a8_pt  test     mAP50 0.3039
+yolo11s_s2 w8a8_pt  sabah    mAP50 0.2194
+yolo11s_s2 w8a8_pt  bentong  mAP50 0.1802
+yolo11s_s2 w8a8_pt  test_s050 mAP50 0.2505
+yolo11s_s2 w8a8_pt  sabah_s050 mAP50 0.1782
+yolo11s_s2 w8a8_pt  bentong_s050 mAP50 0.0806
+yolo11s_s2 w8a8_pc  test     mAP50 0.2976
+yolo11s_s2 w8a8_pc  sabah    mAP50 0.2207
+yolo11s_s2 w8a8_pc  bentong  mAP50 0.1729
+yolo11s_s2 w8a8_pc  test_s050 mAP50 0.2518
+yolo11s_s2 w8a8_pc  sabah_s050 mAP50 0.1771
+yolo11s_s2 w8a8_pc  bentong_s050 mAP50 0.0798
+written mech/simq_yolo11s_s2.csv
