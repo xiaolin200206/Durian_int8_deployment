@@ -1,6 +1,0 @@
-path: /root/datasets/merged
-train: train/images
-val: valid/images
-
-nc: 9
-names: ['Algal', 'Leaf_rot', 'leafhopper_damage', 'Phomopsis', 'Pink_disease', 'Psyllid', 'Root_disease', 'Stem_borer', 'weevil_damage']
